@@ -60,8 +60,50 @@ text-align: center;
     display: flex;
 }
 
+button{
+    background-color: brown;
+    color: aliceblue;
+    padding: 5px 10px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 10px;
+
+}
+
+button:hover{
+    background-color: blue;
+    font-size: 50px;
+    padding: 70px;
+    border-radius: 100px;
+}
+
+a:visited{
+    color: rgb(68, 0, 255);
+}
+
+input:focus{
+    color:red ;
+    background-color: aqua;
+}
+
+#select::selection{
+    color: red;
+    background-color: aquamarine;
+}
 
 
+#hello::selection{
+    color: blue;
+    background-color: chartreuse;
+}
 
+#select::first-letter{
 
+    font-size: 50px;
 
+}
+#hello::first-line{
+    font-size: 40px;
+    color: brown;
+    background-color: aqua;
+}
